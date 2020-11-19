@@ -1,9 +1,11 @@
 Titanic-Machine-Learning-from-Disaster
 # 需要套件
 import pandas as pd
+
 import numpy as np
 * 繪圖相關套件
 import matplotlib.pyplot as plt
+
 import matplotlib.gridspec as gridspec
 import seaborn as sns
 plt.style.use('ggplot')
